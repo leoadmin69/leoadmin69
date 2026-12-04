@@ -477,3 +477,25 @@ main { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1120px; 
   .brand span { display: none; }
   .options.cols-3 .option small { display: none; }
 }
+
+/* ---------- Icônes au trait ---------- */
+.ic { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.option .ico { color: var(--gold-strong); display: grid; place-items: center; }
+.option[aria-pressed="true"] .ico { color: var(--gold); }
+.link-pill .ic { width: 17px; height: 17px; color: var(--gold-strong); }
+.feature .ico {
+  width: 40px; height: 40px; border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--gold-soft); color: var(--gold-strong);
+}
+.modal-badge { color: var(--gold-strong); }
+.modal-badge .ic { width: 28px; height: 28px; }
+.modal-badge.ok { color: var(--ok); }
+.modal-badge.ok .ic { stroke-width: 2.5; }
+
+/* ---------- Contact ---------- */
+.contact { display: grid; gap: 10px; max-width: 420px; margin: 22px auto 0; }
+.contact .ic { width: 20px; height: 20px; }
+.contact .btn-ghost .ic { color: var(--gold-strong); }
+.footer-phone { margin-bottom: 6px; color: var(--text); font-weight: 600; }
+@media (min-width: 640px) { .contact { grid-template-columns: 1fr 1fr; max-width: 560px; } }

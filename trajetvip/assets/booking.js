@@ -340,18 +340,18 @@ function booking() {
 
 function bookingMessage(b) {
   return [
-    '🚘 *NOUVELLE RÉSERVATION — TrajetVIP*',
-    '━━━━━━━━━━━━━━━',
-    `📍 *Départ :* ${b.fromText}`,
-    `🏁 *Arrivée :* ${b.toText}`,
-    `🕐 *Heure :* ${b.whenText}`,
-    state.manualMode ? null : `📏 *Distance :* ${state.km} km (≈ ${formatDuration(state.minutes)})`,
-    `💰 *Prix :* ${b.priceText}`,
-    `💳 *Paiement :* ${b.payment}`,
-    `👥 *Passagers :* ${b.pax}`,
-    '━━━━━━━━━━━━━━━',
-    `👤 *Client :* ${b.name}`,
-    `📱 *WhatsApp client :* ${b.phone}`,
+    '*NOUVELLE RÉSERVATION — TrajetVIP*',
+    ' ',
+    `*Départ :* ${b.fromText}`,
+    `*Arrivée :* ${b.toText}`,
+    `*Heure :* ${b.whenText}`,
+    state.manualMode ? null : `*Distance :* ${state.km} km (≈ ${formatDuration(state.minutes)})`,
+    `*Prix :* ${b.priceText}`,
+    `*Paiement :* ${b.payment}`,
+    `*Passagers :* ${b.pax}`,
+    ' ',
+    `*Client :* ${b.name}`,
+    `*WhatsApp client :* ${b.phone}`,
   ].filter(Boolean).join('\n');
 }
 
@@ -362,7 +362,7 @@ el.form.addEventListener('submit', e => {
 
   const b = booking();
   $('#confirm-notice').innerHTML = state.payment === 'twint'
-    ? '<div class="notice">📲 Le chauffeur vous enverra les informations de paiement Twint sur WhatsApp après confirmation.</div>'
+    ? '<div class="notice">Le chauffeur vous enverra les informations de paiement Twint sur WhatsApp après confirmation.</div>'
     : '';
   $('#confirm-recap').innerHTML = recapHtml([
     ['Départ', b.fromText],
